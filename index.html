@@ -1,0 +1,225 @@
+
+<!doctype html>
+<html amp lang="id">
+<head>
+  <meta charset="utf-8">
+  <script async src="https://cdn.ampproject.org/v0.js"></script>
+  <title>PASIEN77 | Recovery Digital untuk Jiwa Kompetitif</title>
+  <link rel="canonical" href="https://nikkamusic.com/">
+  <meta name="description" content="PASIEN77 Pulihkan fokus dan raih kejayaanmu kembali! Platform gaming dengan sistem stabil, transparansi mutlak, dan peluang jackpot yang menyehatkan. Saatnya kembali ke puncak!">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+  <link rel="icon" type="image/png" href="https://cutegames.top/tsuki/pasien77/fav-pasien77.webp">
+  <meta name="robots" content="index, follow">
+  
+  <style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+  
+  <style amp-custom>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-image: url(https://cutegames.top/tsuki/pasien77/savage.webp);
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+    /* Animasi Koin Turun */
+    .coin-wrapper {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .coin {
+      position: absolute;
+      top: -50px;
+      width: 15px;
+      height: 15px;
+      background: radial-gradient(circle, #ffe066 0%, #c50e01 100%);
+      border: 1px solid #00c6d4;
+      border-radius: 50%;
+      box-shadow: 0 0 5px rgba(0, 247, 255, 0.8);
+      animation: coin-fall linear infinite;
+    }
+    @keyframes coin-fall {
+      0% { transform: translateY(-50px) rotateY(0deg); opacity: 0; }
+      10% { opacity: 1; }
+      100% { transform: translateY(100vh) rotateY(720deg); opacity: 0; }
+    }
+    .coin:nth-child(1) { left: 10%; animation-duration: 4s; }
+    .coin:nth-child(2) { left: 30%; animation-duration: 6s; }
+    .coin:nth-child(3) { left: 50%; animation-duration: 5s; }
+    .coin:nth-child(4) { left: 70%; animation-duration: 7s; }
+
+    .main-container {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      box-sizing: border-box;
+      background: rgb(0 0 0 / .75);
+      position: relative;
+      z-index: 2;
+    }
+
+    .glow-box {
+      width: 100%;
+      max-width: 500px;
+      background: rgba(0, 0, 0, 0.9);
+      border: 1px solid #76c8ff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgb(0, 247, 255);
+    }
+
+    /* Header SL Team Tetap */
+    #_ann {
+      width: 100%;
+      padding: 12px 20px;
+      text-align: center;
+      font-family: sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #7cebff;
+      position: sticky;
+      top: 0;
+      z-index: 9999;
+      background: linear-gradient(135deg,#020101,#86e7ff);
+      animation: _grad 4s ease infinite;
+    }
+    @keyframes _grad {
+      0% { background-position: 0% 50% }
+      50% { background-position: 100% 50% }
+      100% { background-position: 0% 50% }
+    }
+
+    /* Animasi Api Berkobar pada Tombol */
+    .button-container {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      padding: 20px 15px;      gap: 15px;
+      box-sizing: border-box;
+    }
+
+    .action-btn {
+      flex: 1;
+      height: 50px;
+      line-height: 50px;
+      text-align: center;
+      color: #fff;
+      font-weight: 900;
+      font-size: 16px;
+      text-decoration: none;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      background: #000;
+      animation: fire-glow 1s infinite alternate;
+      border: 1px solid #82f0ff;
+    }
+
+    .action-btn::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: conic-gradient(from 0deg, #00a2ff, #ff0000, #996312, #ffff00, #997512, #ffa600, #00a2ff);
+      animation: fire-rotate 3s linear infinite;
+      z-index: -2;
+    }
+
+    .action-btn::after {
+      content: '';
+      position: absolute;
+      inset: 3px;
+      background: #000;
+      border-radius: 6px;
+      z-index: -1;
+    }
+
+    @keyframes fire-rotate { 100% { transform: rotate(360deg); } }
+    @keyframes fire-glow {
+      0% { box-shadow: 0 0 10px #7decff; }
+      100% { box-shadow: 0 0 25px #44e3ff, 0 0 40px #7decff; }
+    }
+
+    .flash-img-wrapper {
+      position: relative;
+      overflow: hidden;
+      margin: 0 15px;
+      border-radius: 12px;
+    }
+
+    /* Efek Lighting pada Banner */
+    .flash-img-wrapper::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -150%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(to right, transparent, rgba(100, 224, 255, 0.582), transparent);
+      animation: sweep 3s infinite;
+      transform: skewX(-20deg);
+    }
+
+    @keyframes sweep { 100% { left: 150%; } }
+
+    .title-text {
+      color: #6ce9ff;
+      font-size: 18px;
+      text-align: center;
+      font-weight: bold;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Efek Koin Turun -->
+  <div class="coin-wrapper">
+    <div class="coin"></div><div class="coin"></div><div class="coin"></div><div class="coin"></div>
+  </div>
+
+  <!-- Header SL Team Tetap Sesuai Permintaan -->
+  <div id="_ann">🚀 This AMP Created By <span>Lim Team</span> 🚀</div>
+
+  <div class="main-container">
+    <div class="content-wrapper">
+      <div class="glow-box">
+        <div style="text-align:center; padding-top:20px;">
+          <amp-img src="https://cutegames.top/tsuki/pasien77/logo-pasien77.webp"
+                    alt="Logo PASIEN77" width="250" height="70" layout="intrinsic">
+          </amp-img>
+        </div>
+
+        <div class="button-container">
+          <a href="https://c.slrect.site/pasien77" class="action-btn">DAFTAR</a>
+          <a href="https://c.slrect.site/pasien77" class="action-btn">LOGIN</a>
+        </div>
+        
+        <div class="flash-img-wrapper">
+          <amp-img src="https://cutegames.top/tsuki/pasien77/savage.webp"
+                    alt="Banner PASIEN77" width="500" height="500" layout="responsive">
+          </amp-img>
+        </div>
+
+        <div class="button-container">
+          <a href="https://c.slrect.site/pasien77" class="action-btn" style="border-color:#fff; animation: white-glow 1.5s infinite alternate;">SLOT PREMIUM</a>
+        </div>
+        
+        <h1 class="title-text">PASIEN77 | TSUKI🌙 • SL TEAM</h1>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
